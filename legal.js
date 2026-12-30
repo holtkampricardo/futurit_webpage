@@ -60,7 +60,7 @@ These Terms are governed by the laws of <strong>Spain</strong>, without prejudic
 <p><strong>Data controller:</strong> Buildit Labs · <a href="mailto:aplicacionfuturit@gmail.com">aplicacionfuturit@gmail.com</a><br>
 <strong>Version:</strong> September 2026 · <strong>Website:</strong> <a href="https://www.getfuturit.app/">getfuturit.app</a></p>
 <br>
-<p>This Privacy Policy describes how we process personal data when you visit our site and join the waitlist, in accordance with Regulation (EU) 2016/679 (GDPR) and applicable Spanish data protection law (LOPDGDD). For the mobile app (local-first storage and optional AI coach), see also <a href="./privacidad.html">privacidad.html</a>.</p>
+<p>This Privacy Policy describes how we process personal data when you visit our site and join the waitlist, in accordance with Regulation (EU) 2016/679 (GDPR) and applicable Spanish data protection law (LOPDGDD). For the mobile app (data stored on your phone), see also <a href="./privacidad.html">privacidad.html</a>.</p>
 <br>
 <p><strong>1. Categories of data</strong><br>
 - <strong>Identification:</strong> email address.<br>
@@ -213,7 +213,7 @@ Estos Términos se rigen por la ley de <strong>España</strong>, sin perjuicio d
 <p><strong>Responsable:</strong> Buildit Labs · <a href="mailto:aplicacionfuturit@gmail.com">aplicacionfuturit@gmail.com</a><br>
 <strong>Versión:</strong> septiembre 2026 · <strong>Web:</strong> <a href="https://www.getfuturit.app/">getfuturit.app</a></p>
 <br>
-<p>Esta Política de Privacidad describe cómo tratamos datos personales cuando visitas nuestro sitio y te apuntas a la lista de espera, conforme al Reglamento (UE) 2016/679 (RGPD) y la LOPDGDD. Para la app (datos locales y coach de IA opcional), consulta también <a href="./privacidad.html">privacidad.html</a>.</p>
+<p>Esta Política de Privacidad describe cómo tratamos datos personales cuando visitas nuestro sitio y te apuntas a la lista de espera, conforme al Reglamento (UE) 2016/679 (RGPD) y la LOPDGDD. Para la app (datos guardados en tu móvil), consulta también <a href="./privacidad.html">privacidad.html</a>.</p>
 <br>
 <p><strong>1. Categorías de datos</strong><br>
 - <strong>Identificación:</strong> dirección de email.<br>

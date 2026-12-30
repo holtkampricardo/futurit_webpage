@@ -23,13 +23,13 @@ const EN = {
   m0: 'None', m3: '3 bad years', m6: '6 bad years',
   't-h': 'What you have is nobody else’s business', t1: 'No account', 't1-p': 'Open the app and start. We do not even ask for your email.',
   t2: 'No bank link', 't2-p': 'You write down the amounts. Nobody connects to your accounts.',
-  t3: 'On your phone', 't3-p': 'Stored encrypted on your phone. Only if you ask the coach is a summary sent to Google to answer you.',
+  t3: 'On your phone', 't3-p': 'Stored encrypted on your phone, and the app does not send it anywhere.',
   'f-h': 'Common questions',
   q1: 'Is Futurit financial advice?', a1: 'No. It is an educational simulation tool. It does not provide regulated investment recommendations or replace a professional advisor.',
   q2: 'Where is my data stored?', a2: 'In the app, data stays on your device. This website only collects your email if you join the waitlist.',
   q3: 'When will it be available?', a3: 'We are preparing the App Store and Google Play launch. Join the waitlist and we will let you know when Futurit is ready.',
-  q4: 'Does the app cost money?', a4: 'Tracking, simulating and following your goals will be free. Futurit Plus, with more saved plans and unbranded reports, may arrive later as an in-app purchase. There is no charge today.',
-  q5: 'What data does the AI coach use?', a5: 'Only if you use it: your question and a summary of your simulation. Futurit sends them to Google Gemini to generate the reply. If you do not use it, the rest of the app stays on your phone.',
+  q4: 'Does the app cost money?', a4: 'The app will be free, with no purchases and no ads. If we ever add paid features, they will be optional and we will tell you first.',
+  q5: 'What if I change phones?', a5: 'Your data does not show up on the new one by itself, because no server keeps it. You can export your list of assets as a CSV file and import it there. The history of movements is not included in that file.',
   q6: 'What data does this website collect?', a6: 'Only your email if you join the waitlist, plus your consent records. We do not sell your data. The Privacy Policy has the details.',
   'l-h': 'We will tell you when it is out', 'l-p': 'Coming soon to iPhone and Android. One email on launch day, and you can unsubscribe anytime.', 'l-correo': 'Your email',
   terms: 'I confirm I am at least 16 years old and I have read and accept the <button type="button" class="modal-link" data-type="terms">Terms & Conditions</button>, the <button type="button" class="modal-link" data-type="privacy">Privacy Policy</button> and the <button type="button" class="modal-link" data-type="legal">Legal Notice</button>.',
@@ -398,7 +398,7 @@ function cabecera() {
 let textosLegales = null;
 const pedirTextos = () => (textosLegales ??= new Promise((ok, mal) => {
   const s = document.createElement('script');
-  s.src = './legal.js?v=20';
+  s.src = './legal.js?v=21';
   s.onload = ok;
   s.onerror = () => { textosLegales = null; mal(new Error('legal.js')); };
   document.head.append(s);
