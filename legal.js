@@ -143,9 +143,7 @@ Processing of personal data is described in our <span class="modal-link" data-ty
 These are required for basic operation and do not require consent under ePrivacy rules.</p>
 <br>
 <p><strong>2. Third-party services</strong><br>
-When you use the waitlist form, data is sent to <strong>Formspree</strong>. When pages load, resources may be requested from:<br>
-- <strong>Google Fonts</strong> (fonts.googleapis.com / fonts.gstatic.com)<br>
-These providers may process technical data (IP, device info). See their respective privacy policies. You can reject non-essential processing via the banner.</p>
+When you use the waitlist form, data is sent to <strong>Formspree</strong>. This provider may process technical data (IP, device info). See its privacy policy. You can reject non-essential processing via the banner.</p>
 <br>
 <p><strong>3. Your choice</strong><br>
 You can accept or reject non-essential processing via the cookie banner. Rejecting does not block access to the site, but some preferences may not be saved. You can delete localStorage via your browser settings.</p>
@@ -297,9 +295,7 @@ El tratamiento se describe en nuestra <span class="modal-link" data-type="privac
 Necesarias para el funcionamiento básico.</p>
 <br>
 <p><strong>2. Servicios de terceros</strong><br>
-Al usar el formulario, los datos se envían a <strong>Formspree</strong>. Al cargar páginas pueden solicitarse recursos de:<br>
-- <strong>Google Fonts</strong> (fonts.googleapis.com / fonts.gstatic.com)<br>
-Estos proveedores pueden tratar datos técnicos (IP, dispositivo). Puedes rechazar tratamientos no esenciales en el banner.</p>
+Al usar el formulario, los datos se envían a <strong>Formspree</strong>. Este proveedor puede tratar datos técnicos (IP, dispositivo). Puedes rechazar tratamientos no esenciales en el banner.</p>
 <br>
 <p><strong>3. Tu elección</strong><br>
 Puedes aceptar o rechazar. Rechazar no bloquea el acceso al sitio. Puedes borrar el localStorage desde el navegador.</p>

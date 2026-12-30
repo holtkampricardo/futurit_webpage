@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Futurit — App de simulación patrimonial | getfuturit.app</title>
-  <meta name="description" content="Futurit es la app para visualizar tu patrimonio, activos, metas y escenarios financieros. Simulador patrimonial personal. Datos en tu dispositivo. Próximamente en iOS y Android.">
+  <title>Futurit: mira a dónde llega tu dinero</title>
+  <meta name="description" content="Apunta lo que tienes y lo que ahorras. Futurit te enseña cómo va y a dónde podría llegar. Tus datos se quedan en tu móvil. Próximamente en iPhone y Android.">
   <meta name="keywords" content="Futurit, getfuturit, futurit app, patrimonio, simulación financiera, simulador patrimonial, activos, metas, escenarios, app iOS, app Android">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="Buildit Labs">
@@ -14,808 +14,320 @@
   <link rel="manifest" href="./manifest.json">
   <meta property="og:site_name" content="Futurit">
   <meta property="og:locale" content="es_ES">
-  <meta property="og:title" content="Futurit — Simulador patrimonial personal">
-  <meta property="og:description" content="Futurit te ayuda a visualizar tu patrimonio, activos, metas y escenarios. App en desarrollo para iOS y Android.">
+  <meta property="og:title" content="Futurit: mira a dónde llega tu dinero">
+  <meta property="og:description" content="Apunta lo que tienes y lo que ahorras. Futurit te enseña cómo va y a dónde podría llegar. Tus datos se quedan en tu móvil. Próximamente en iPhone y Android.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.getfuturit.app/">
-  <meta property="og:image" content="https://www.getfuturit.app/assets/og-image.png?v=11">
+  <meta property="og:image" content="https://www.getfuturit.app/assets/og-image.png?v=20">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Futurit — simulador patrimonial personal">
+  <meta property="og:image:alt" content="Futurit: mira a dónde llega tu dinero">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@getfuturit">
-  <meta name="twitter:title" content="Futurit — Simulador patrimonial personal">
-  <meta name="twitter:description" content="Futurit te ayuda a visualizar tu patrimonio, activos, metas y escenarios. Próximamente en iOS y Android.">
-  <meta name="twitter:image" content="https://www.getfuturit.app/assets/og-image.png?v=11">
-  <meta name="twitter:image:alt" content="Futurit — simulador patrimonial personal">
-  <meta name="theme-color" content="#09090f">
+  <meta name="twitter:title" content="Futurit: mira a dónde llega tu dinero">
+  <meta name="twitter:description" content="Apunta lo que tienes y lo que ahorras. Futurit te enseña cómo va y a dónde podría llegar. Tus datos se quedan en tu móvil. Próximamente en iPhone y Android.">
+  <meta name="twitter:image" content="https://www.getfuturit.app/assets/og-image.png?v=20">
+  <meta name="twitter:image:alt" content="Futurit: mira a dónde llega tu dinero">
+  <meta name="theme-color" content="#4ade80">
   <link rel="icon" href="./favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="./apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="48x48" href="./assets/icon-48.png?v=11">
-  <link rel="icon" type="image/png" sizes="96x96" href="./assets/icon-96.png?v=11">
-  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png?v=11">
-  <link rel="icon" type="image/png" sizes="512x512" href="./assets/icon.png?v=11">
-  <link rel="apple-touch-icon" sizes="192x192" href="./assets/icon-192.png?v=11">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
-  <link rel="stylesheet" href="./index.css?v=5">
+  <link rel="icon" type="image/png" sizes="48x48" href="./assets/icon-48.png?v=20">
+  <link rel="icon" type="image/png" sizes="96x96" href="./assets/icon-96.png?v=20">
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png?v=20">
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/icon.png?v=20">
+  <link rel="apple-touch-icon" sizes="192x192" href="./assets/icon-192.png?v=20">
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/outfit-700.woff2" crossorigin>
+  <link rel="stylesheet" href="./index.css?v=20">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://www.getfuturit.app/#website",
-        "url": "https://www.getfuturit.app/",
-        "name": "Futurit",
-        "alternateName": ["getfuturit", "Futurit app", "getfuturit.app"],
-        "description": "Futurit — simulador patrimonial personal para visualizar activos, metas y escenarios financieros.",
-        "inLanguage": "es",
-        "publisher": { "@id": "https://www.getfuturit.app/#organization" }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.getfuturit.app/#website",
+      "url": "https://www.getfuturit.app/",
+      "name": "Futurit",
+      "alternateName": [
+        "getfuturit",
+        "Futurit app",
+        "getfuturit.app"
+      ],
+      "description": "Futurit: simulador patrimonial personal para visualizar activos, metas y escenarios financieros.",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://www.getfuturit.app/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.getfuturit.app/#organization",
+      "name": "Futurit",
+      "legalName": "Buildit Labs",
+      "url": "https://www.getfuturit.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.getfuturit.app/assets/logo.png?v=20",
+        "width": 1600,
+        "height": 704
       },
-      {
-        "@type": "Organization",
-        "@id": "https://www.getfuturit.app/#organization",
-        "name": "Futurit",
-        "legalName": "Buildit Labs",
-        "url": "https://www.getfuturit.app/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://www.getfuturit.app/assets/logo.png?v=11",
-          "width": 1600,
-          "height": 704
-        },
-        "sameAs": ["https://www.instagram.com/getfuturit/"],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "email": "aplicacionfuturit@gmail.com",
-          "contactType": "customer support",
-          "availableLanguage": ["Spanish", "English"]
-        }
-      },
-      {
-        "@type": "MobileApplication",
-        "@id": "https://www.getfuturit.app/#app",
-        "name": "Futurit",
-        "alternateName": "getfuturit",
-        "url": "https://www.getfuturit.app/",
-        "description": "Futurit es un simulador patrimonial personal: visualiza activos, metas y escenarios. Herramienta educativa; no es asesoramiento financiero regulado.",
-        "applicationCategory": "FinanceApplication",
-        "operatingSystem": "iOS, Android",
-        "image": "https://www.getfuturit.app/assets/logo.png?v=11",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-        "author": { "@id": "https://www.getfuturit.app/#organization" }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.getfuturit.app/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Futurit es asesoramiento financiero?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Futurit es una herramienta educativa de simulación. No ofrece recomendaciones de inversión reguladas ni sustituye a un asesor profesional."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Dónde se guardan mis datos en Futurit?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "En la app, los datos permanecen en tu dispositivo. Esta web solo recoge tu email si te apuntas a la lista de espera."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cuándo estará disponible Futurit?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Futurit se está preparando para el lanzamiento en la App Store y Google Play. Apúntate a la lista y te avisaremos cuando esté listo."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Tiene coste la app Futurit?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "El simulador core será gratuito. Futurit Plus puede llegar más adelante vía compra in-app; hoy no hay cobro. El coach opcional usa la infraestructura de Futurit (cuotas); al usarlo se envía un resumen de tu simulación a Google Gemini."
-            }
-          }
+      "sameAs": [
+        "https://www.instagram.com/getfuturit/"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "aplicacionfuturit@gmail.com",
+        "contactType": "customer support",
+        "availableLanguage": [
+          "Spanish",
+          "English"
         ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://www.getfuturit.app/#app",
+      "name": "Futurit",
+      "alternateName": "getfuturit",
+      "url": "https://www.getfuturit.app/",
+      "description": "Futurit es un simulador patrimonial personal: visualiza activos, metas y escenarios. Herramienta educativa; no es asesoramiento financiero regulado.",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "iOS, Android",
+      "image": "https://www.getfuturit.app/assets/logo.png?v=20",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@id": "https://www.getfuturit.app/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.getfuturit.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Futurit es asesoramiento financiero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es una herramienta educativa de simulación. No ofrece recomendaciones de inversión reguladas ni sustituye a un asesor profesional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se guardan mis datos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la app, los datos permanecen en tu dispositivo. Esta web solo recoge tu email si te apuntas a la lista de espera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo estará disponible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estamos preparando el lanzamiento en la App Store y Google Play. Apúntate a la lista y te avisaremos cuando Futurit esté listo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Tiene coste la app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Registrar, simular y seguir tus metas será gratuito. Futurit Plus, con más planes guardados e informes sin marca, puede llegar más adelante como compra dentro de la app. Hoy no hay cobro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué datos usa el coach de IA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo si lo usas: tu pregunta y un resumen de tu simulación. Futurit los envía a Google Gemini para generar la respuesta. Si no lo usas, el resto de la app sigue en tu móvil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué datos recoge esta web?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo tu email si te apuntas a la lista de espera, más el registro de tus consentimientos. No vendemos tus datos. Tienes el detalle en la Política de Privacidad."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
-<body>
-<div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-
-<header id="site-header" class="site-header site-header--slim">
-  <div class="header-shell header-shell--slim">
-    <a href="./" class="site-logo-link" aria-label="Futurit — inicio">
-      <img src="./assets/logo.png?v=11" alt="Futurit — simulador patrimonial personal" class="site-logo" width="200" height="88" fetchpriority="high" decoding="async">
-    </a>
-    <nav class="header-nav" aria-label="Principal">
-      <a href="#features" data-lang="nav-features">Funciones</a>
-      <a href="#compare" data-lang="nav-compare">Por qué</a>
-      <a href="#faq" data-lang="nav-faq">FAQ</a>
-      <a href="./privacidad.html" data-lang="nav-privacy">Privacidad</a>
-    </nav>
-    <div class="header-actions">
-      <a href="#cta" class="btn-primary btn-glow btn-sm" data-lang="notify-me">Avísame</a>
-      <button type="button" id="mobile-nav-toggle" class="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menú">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
-    </div>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Navegación móvil">
-      <a href="#features" data-lang="nav-features">Funciones</a>
-      <a href="#compare" data-lang="nav-compare">Por qué</a>
-      <a href="#faq" data-lang="nav-faq">FAQ</a>
-      <a href="./privacidad.html" data-lang="nav-privacy">Privacidad</a>
-      <a href="#cta" data-lang="notify-me">Avísame</a>
-    </nav>
-  </div>
+<body class="quieto sin-js">
+<a class="salto" href="#contenido" data-t="saltar">Saltar al contenido</a>
+<header class="cabecera" id="cabecera">
+  <a class="logo" href="./" aria-label="Futurit, inicio"><svg viewBox="0 -14 327.5 114" role="img" aria-label="Futurit"><g fill="none" stroke="currentColor" stroke-width="19"><path d="M9.5 18V100M9 27.5H50M9 62H44" transform="translate(0 0)"/><path d="M9.5 42V74A16.5 16.5 0 0 0 42.5 74V42M42.5 70V100" transform="translate(57 0)"/><path d="M17 28V74Q17 90.5 32 90.5H38M0 51.5H38" transform="translate(116 0)"/><path d="M9.5 42V74A16.5 16.5 0 0 0 42.5 74V42M42.5 70V100" transform="translate(161 0)"/><path d="M9.5 42V100M9.5 76Q9.5 51.5 28 51.5H32" transform="translate(220 0)"/><path d="M9.5 42V100" transform="translate(260.5 0)"/><path d="M17 28V74Q17 90.5 32 90.5H38M0 51.5H38" transform="translate(286.5 0)"/></g><path fill="currentColor" d="M260.5 20.5L278.5 3.5L290.5 12.5L313.5 -10.5V2.5L290.5 25.5L278.5 16.5L260.5 33.5Z"/><circle cx="313.5" cy="-4" r="9" fill="#7c2ae8"/></svg></a>
+  <nav aria-label="Principal" data-label="nav">
+    <a href="#viaje" data-t="n1">Un ejemplo</a>
+    <a href="#app" data-t="n2">La app</a>
+    <a href="#prueba" data-t="n3">Pruébalo</a>
+    <a href="#preguntas" data-t="n4">Preguntas</a>
+  </nav>
+  <a class="boton" href="#lista" data-t="avisame">Avísame</a>
 </header>
 
-<main>
-  <section class="hero hero--premium" id="top">
-    <div class="hero-wash" aria-hidden="true"></div>
-    <div class="hero-grain" aria-hidden="true"></div>
-
-    <div class="container hero-split">
-      <div class="hero-copy">
-        <div class="hero-eyebrow reveal">
-          <span class="hero-eyebrow-new" data-lang="hero-new">Nuevo</span>
-          <span data-lang="hero-eyebrow">Simulación patrimonial clara</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </div>
-
-        <p class="hero-brand-mark reveal" aria-label="Futurit">
-          <img src="./assets/logo.png?v=11" alt="Futurit" class="hero-brand-logo" width="280" height="123" fetchpriority="high" decoding="async">
-        </p>
-
-        <h1 class="hero-title" id="hero-title" data-lang-words="hero-title">Construye una visión más clara de tu patrimonio</h1>
-
-        <p class="hero-subtitle reveal reveal-delay-1" data-lang="hero-subtitle">
-          Activos, metas y escenarios en tu bolsillo. Datos en tu dispositivo.
-        </p>
-
-        <div class="hero-actions reveal reveal-delay-2">
-          <a href="#cta" class="btn-primary btn-glow btn-shimmer" data-lang="notify-me-cta">Avísame cuando esté disponible</a>
-          <a href="#features" class="btn-ghost btn-glass" data-lang="hero-explore">Explorar funciones</a>
-        </div>
-
-        <ul class="hero-trust reveal reveal-delay-3" aria-label="Principios">
-          <li data-lang="principle-1">Local-first</li>
-          <li data-lang="principle-2">Core gratis</li>
-          <li data-lang="principle-3">Herramienta educativa</li>
-        </ul>
-      </div>
-
-      <div class="hero-stage hero-stage--mascot reveal reveal-delay-1" id="hero-stage" aria-hidden="true">
-        <div class="mascot-glow"></div>
-        <div class="mascot-core" id="orb-spin">
-          <picture>
-            <source srcset="./assets/hero-mascot.webp?v=11" type="image/webp">
-            <img
-              src="./assets/hero-mascot.png?v=11"
-              alt=""
-              class="mascot-hero-img"
-              width="1400"
-              height="1823"
-              decoding="async"
-              fetchpriority="high"
-            >
-          </picture>
-        </div>
-      </div>
+<main id="contenido">
+  <section class="portada" id="portada" data-cabecera="">
+    <div class="portada-texto">
+      <h1 data-t="h1">Mira a dónde llega tu dinero.</h1>
+      <p data-t="lede">Apunta lo que tienes y lo que ahorras. Futurit te enseña cómo va y a dónde podría llegar.</p>
+      <a class="boton" href="#lista" data-t="cta">Avísame cuando salga</a>
     </div>
-    <p class="hero-disclaimer-bar" data-lang="hero-disclaimer">Herramienta educativa de simulación. No es asesoramiento financiero ni de inversión regulado.</p>
-  </section>
-
-  <section class="marquee-section" aria-hidden="true">
-    <div class="marquee-row">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span class="marquee-item" data-lang="mq-1">Patrimonio proyectado</span>
-          <span class="marquee-item" data-lang="mq-2">Escenarios múltiples</span>
-          <span class="marquee-item" data-lang="mq-3">Metas con plazo</span>
-          <span class="marquee-item" data-lang="mq-4">Import CSV / Excel</span>
-          <span class="marquee-item" data-lang="mq-5">Privacidad local</span>
-          <span class="marquee-item" data-lang="mq-6">Coach IA opcional</span>
-        </div>
-        <div class="marquee-group" aria-hidden="true">
-          <span class="marquee-item" data-lang="mq-1">Patrimonio proyectado</span>
-          <span class="marquee-item" data-lang="mq-2">Escenarios múltiples</span>
-          <span class="marquee-item" data-lang="mq-3">Metas con plazo</span>
-          <span class="marquee-item" data-lang="mq-4">Import CSV / Excel</span>
-          <span class="marquee-item" data-lang="mq-5">Privacidad local</span>
-          <span class="marquee-item" data-lang="mq-6">Coach IA opcional</span>
-        </div>
-      </div>
-    </div>
-    <div class="marquee-row marquee-row--reverse">
-      <div class="marquee-track">
-        <div class="marquee-group">
-          <span class="marquee-item" data-lang="mq-7">Time Travel</span>
-          <span class="marquee-item" data-lang="mq-8">Inflación real</span>
-          <span class="marquee-item" data-lang="mq-9">Core gratis</span>
-          <span class="marquee-item" data-lang="mq-10">Exporta tus datos</span>
-          <span class="marquee-item" data-lang="mq-11">Crew patrimonial</span>
-          <span class="marquee-item" data-lang="mq-12">Herramienta educativa</span>
-        </div>
-        <div class="marquee-group" aria-hidden="true">
-          <span class="marquee-item" data-lang="mq-7">Time Travel</span>
-          <span class="marquee-item" data-lang="mq-8">Inflación real</span>
-          <span class="marquee-item" data-lang="mq-9">Core gratis</span>
-          <span class="marquee-item" data-lang="mq-10">Exporta tus datos</span>
-          <span class="marquee-item" data-lang="mq-11">Crew patrimonial</span>
-          <span class="marquee-item" data-lang="mq-12">Herramienta educativa</span>
-        </div>
-      </div>
+    <svg class="lienzo" id="lienzo" aria-hidden="true"><path id="l-futuro" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round"/><path id="l-valor"/></svg>
+    <button type="button" class="punto" id="punto" role="slider" aria-valuemin="1" aria-valuemax="30" aria-valuenow="10" aria-label="Años y ahorro al mes: izquierda y derecha cambian los años; arriba y abajo, lo que ahorras" data-label="punto">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M3 12h18M9 6l3-3 3 3M9 18l3 3 3-3M6 9l-3 3 3 3M18 9l3 3-3 3"/></svg>
+    </button>
+    <span class="pista" id="pista" aria-hidden="true" data-t="pista">Arrástrame</span>
+    <div class="lectura" id="lectura">
+      <output for="punto"><b id="cifra">93.000 €</b><span id="cifra-texto">en 10 años, ahorrando 500 € al mes</span></output>
+      <p class="nota" data-t="supuesto">Empezando con 10.000 € y suponiendo un 5 % anual. Es una simulación, no una promesa.</p>
     </div>
   </section>
 
-  <section class="principles-section" aria-label="Principios">
-    <div class="container principles-grid">
-      <div class="principle-pill reveal"><span class="principle-icon">◆</span><span data-lang="principle-1">Local-first</span></div>
-      <div class="principle-pill reveal reveal-delay-1"><span class="principle-icon">◆</span><span data-lang="principle-2">Core gratis</span></div>
-      <div class="principle-pill reveal reveal-delay-2"><span class="principle-icon">◆</span><span data-lang="principle-3">Herramienta educativa</span></div>
-      <div class="principle-pill reveal reveal-delay-3"><span class="principle-icon">◆</span><span data-lang="principle-4">iOS y Android</span></div>
+  <section class="viaje" id="viaje" data-cabecera="en-noche">
+    <div class="viaje-vista">
+      <div class="viaje-arriba">
+        <h2 data-t="v-h">Quince años en una línea</h2>
+        <p class="cuenta" aria-hidden="true"><span id="v-ano">2026</span><b id="v-valor">10.000 €</b></p>
+      </div>
+      <div class="mundo" id="mundo">
+        <svg id="v-svg" aria-hidden="true"><path id="v-fondo" stroke="#372a80" stroke-width="30"/><path id="v-linea" stroke="#4ade80" stroke-width="30"/></svg>
+        <ol class="hitos" id="hitos">
+          <li data-mes="4"><h3 data-t="v1">Empiezas con lo que tienes</h3><p data-t="v1-p">10.000 € y 300 € al mes. No hace falta más para dibujar la línea.</p></li>
+          <li data-mes="28"><h3 data-t="v2">Te suben el sueldo</h3><p data-t="v2-p">Pones 100 € más cada mes y ves al momento cuánto cambia el final.</p></li>
+          <li data-mes="49"><h3 data-t="v3">El mercado cae un 25 %</h3><p data-t="v3-p">Pasa. Ves qué parte es la caída y qué parte es lo que has ahorrado tú.</p></li>
+          <li data-mes="97"><h3 data-t="v4">Llega la entrada del piso</h3><p data-t="v4-p">Sacas 20.000 €. La meta está cumplida y la línea sigue desde ahí.</p></li>
+          <li data-mes="180" data-fin><h3 data-t="v5">Y aquí estás</h3><p data-t="v5-p">Con subidas, una caída y un piso por el camino. Y sabiendo de dónde sale cada euro.</p></li>
+        </ol>
+      </div>
+      <span class="viaje-punto" id="v-punto" aria-hidden="true"></span>
+      <p class="nota" data-t="v-nota">Historia inventada, al 5 % anual supuesto salvo la caída. El resultado real puede ser menor, incluso con pérdidas.</p>
     </div>
   </section>
 
-  <section class="stats-section">
-    <div class="container stats-grid">
-      <article class="stat-card spotlight-card reveal">
-        <div class="stat-value"><span data-count="100">0</span><span class="suffix">%</span></div>
-        <p class="stat-label" data-lang="stat-1">Datos almacenados en tu dispositivo. Sin cuenta obligatoria.</p>
-      </article>
-      <article class="stat-card spotlight-card reveal reveal-delay-1">
-        <div class="stat-value"><span data-count="3">0</span><span class="suffix" data-lang="stat-2-suffix"> escenarios</span></div>
-        <p class="stat-label" data-lang="stat-2">Optimista, base y pesimista para cada proyección.</p>
-      </article>
-      <article class="stat-card spotlight-card reveal reveal-delay-2">
-        <div class="stat-value" data-lang="stat-3-value">iOS + Android</div>
-        <p class="stat-label" data-lang="stat-3">Lanzamiento en App Store y Google Play. Lista de espera abierta.</p>
-      </article>
+  <section id="app" data-cabecera="en-blanco">
+    <div class="app-titulo"><h2 data-t="a-h">Lo que tienes, sin hojas de cálculo</h2></div>
+    <div class="bandas">
+    <article class="banda" style="--c: var(--menta)">
+      <h3 data-t="hoy">Hoy</h3>
+      <p data-t="hoy-p">Cuánto tienes y si vas por delante o por detrás de tu plan.</p>
+      <div class="telefono"><div><img src="./assets/app-hoy.webp?v=20" width="780" height="1600" loading="lazy" alt="Pantalla Hoy de Futurit: patrimonio, gráfica y aportación del mes" data-alt="hoy-alt"></div></div>
+    </article>
+    <article class="banda" style="--c: var(--morado); --t: #fff">
+      <h3 data-t="futuro">Futuro</h3>
+      <p data-t="futuro-p">Cuánto podrías tener, si va bien y si va mal. Mueve los años y mira.</p>
+      <div class="telefono"><div><img src="./assets/app-futuro.webp?v=20" width="780" height="1600" loading="lazy" alt="Pantalla Futuro de Futurit: previsión con escenario malo y bueno" data-alt="futuro-alt"></div></div>
+    </article>
+    <article class="banda" style="--c: var(--lavanda)">
+      <h3 data-t="cartera">Cartera</h3>
+      <p data-t="cartera-p">En qué está repartido y cuánto ha hecho el mercado en cada sitio.</p>
+      <div class="telefono"><div><img src="./assets/app-cartera.webp?v=20" width="780" height="1600" loading="lazy" alt="Pantalla Cartera de Futurit: reparto por colores y lista de activos" data-alt="cartera-alt"></div></div>
+    </article>
     </div>
   </section>
 
-  <section class="process-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-label"><span data-lang="section-process">Cómo funciona</span></p>
-        <h2 data-lang="process-title">De tus activos a tu futuro, en tres pasos</h2>
+  <section class="prueba" id="prueba" data-cabecera="en-blanco">
+    <div style="--c: var(--blanco)">
+      <h2 data-t="p1-h">¿Y si sumáis fuerzas?</h2>
+      <p data-t="p1-p">Añade a tu gente y mira hasta dónde llegaríais en 20 años, poniendo 300 € al mes cada persona.</p>
+      <div class="opciones" id="gente" role="group" aria-label="Quién suma" data-label="gente">
+        <button type="button" aria-pressed="true" data-t="g1">Tú</button><button type="button" aria-pressed="true" data-t="g2">Tu pareja</button><button type="button" aria-pressed="false" data-t="g3">Tu hermana</button><button type="button" aria-pressed="false" data-t="g4">Tu mejor amigo</button>
       </div>
-      <ol class="process-grid">
-        <li class="process-step spotlight-card reveal">
-          <span class="process-num">01</span>
-          <h3 data-lang="step-1-title">Registra tu patrimonio</h3>
-          <p data-lang="step-1-desc">Añade activos manualmente o importa desde CSV/Excel. Organiza por titular con tu crew.</p>
-        </li>
-        <li class="process-step spotlight-card reveal reveal-delay-1">
-          <span class="process-num">02</span>
-          <h3 data-lang="step-2-title">Define metas y escenarios</h3>
-          <p data-lang="step-2-desc">Fija objetivos con plazo y modela bandas optimista, base y pesimista.</p>
-        </li>
-        <li class="process-step spotlight-card reveal reveal-delay-2">
-          <span class="process-num">03</span>
-          <h3 data-lang="step-3-title">Visualiza y decide</h3>
-          <p data-lang="step-3-desc">Explora proyecciones, Time Travel y evolución mensual. Tú mantienes el control.</p>
-        </li>
-      </ol>
+      <output id="gente-total" aria-live="polite"></output>
+      <svg id="gente-svg" viewBox="0 0 800 380" preserveAspectRatio="none" aria-hidden="true"></svg>
+    </div>
+    <div style="--c: var(--menta)">
+      <h2 data-t="p2-h">¿Y si empieza mal?</h2>
+      <p data-t="p2-p">Los primeros años no siempre acompañan. Pon unos cuantos malos y mira cuánto cambia el final.</p>
+      <div class="opciones" id="malos" role="radiogroup" aria-label="Años malos al principio" data-label="malos">
+        <button type="button" role="radio" aria-checked="false" data-n="0" data-t="m0">Ninguno</button><button type="button" role="radio" aria-checked="true" data-n="3" data-t="m3">3 años malos</button><button type="button" role="radio" aria-checked="false" data-n="6" data-t="m6">6 años malos</button>
+      </div>
+      <output id="malos-total" aria-live="polite"></output>
+      <svg id="malos-svg" viewBox="0 0 800 380" preserveAspectRatio="none" aria-hidden="true"></svg>
     </div>
   </section>
 
-  <section id="features" class="features-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-label"><span data-lang="section-features">Funciones</span></p>
-        <h2 data-lang="features-title">Todo lo esencial para modelar tu futuro</h2>
-        <p data-lang="features-subtitle">Claridad patrimonial en el bolsillo — sin hojas de cálculo ni asesoramiento opaco.</p>
-      </div>
+  <section class="tuyo" id="tuyo" data-cabecera="fuera">
+    <h2 data-t="t-h">Lo que tienes no le importa a nadie más</h2>
+    <div class="secreto"><span id="secreto" aria-live="polite">••••••</span><button type="button" id="ojo" aria-pressed="false" aria-label="Mostrar importe" data-label="ojo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/><path id="ojo-raya" d="M4 4l16 16"/></svg></button></div>
+    <dl class="tuyo-datos">
+      <div><dt data-t="t1">Sin cuenta</dt><dd data-t="t1-p">Abres la app y empiezas. No te pedimos ni el correo.</dd></div>
+      <div><dt data-t="t2">Sin tu banco</dt><dd data-t="t2-p">Apuntas tú los importes. Nadie se conecta a tus cuentas.</dd></div>
+      <div><dt data-t="t3">En tu móvil</dt><dd data-t="t3-p">Se guarda cifrado en tu teléfono. Solo si le preguntas al coach se envía un resumen a Google para responderte.</dd></div>
+    </dl>
+  </section>
 
-      <div class="bento-grid">
-        <article class="bento-card bento-card--hero spotlight-card gradient-border reveal">
-          <div class="bento-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
-          </div>
-          <h3 data-lang="f1-title">Patrimonio proyectado</h3>
-          <p data-lang="f1-desc">Dashboard con evolución mensual, inflación nominal o real y Time Travel para revisar el pasado.</p>
-          <div class="bento-mini-ui bento-dash" aria-hidden="true">
-            <div class="bento-dash-top">
-              <div>
-                <span class="bento-dash-label" data-lang="ui-wealth">Patrimonio proyectado</span>
-                <strong class="bento-dash-value">€284.500</strong>
-              </div>
-              <span class="bento-dash-delta">+12,4%</span>
-            </div>
-            <div class="bento-dash-chart">
-              <svg viewBox="0 0 320 140" preserveAspectRatio="none" class="bento-dash-svg">
-                <defs>
-                  <linearGradient id="dash-fill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(46,224,106,0.45)"/>
-                    <stop offset="100%" stop-color="rgba(46,224,106,0)"/>
-                  </linearGradient>
-                  <linearGradient id="dash-stroke" x1="0" y1="0" x2="1" y2="0">
-                    <stop offset="0%" stop-color="#1a9f5c"/>
-                    <stop offset="100%" stop-color="#7dffab"/>
-                  </linearGradient>
-                  <filter id="dash-glow" x="-20%" y="-20%" width="140%" height="140%">
-                    <feGaussianBlur stdDeviation="2.5" result="blur"/>
-                    <feMerge>
-                      <feMergeNode in="blur"/>
-                      <feMergeNode in="SourceGraphic"/>
-                    </feMerge>
-                  </filter>
-                </defs>
-                <g class="bento-dash-grid" stroke="rgba(255,255,255,0.06)" stroke-width="1">
-                  <line x1="0" y1="28" x2="320" y2="28"/>
-                  <line x1="0" y1="56" x2="320" y2="56"/>
-                  <line x1="0" y1="84" x2="320" y2="84"/>
-                  <line x1="0" y1="112" x2="320" y2="112"/>
-                </g>
-                <path class="bento-dash-area" d="M0,108 C40,102 55,88 80,82 S120,70 160,58 S220,42 260,36 S300,22 320,18 L320,140 L0,140 Z" fill="url(#dash-fill)"/>
-                <path class="bento-dash-line" d="M0,108 C40,102 55,88 80,82 S120,70 160,58 S220,42 260,36 S300,22 320,18" fill="none" stroke="url(#dash-stroke)" stroke-width="2.75" stroke-linecap="round" filter="url(#dash-glow)"/>
-                <circle class="bento-dash-dot" cx="320" cy="18" r="4.5" fill="#7dffab"/>
-                <circle class="bento-dash-dot" cx="320" cy="18" r="8" fill="rgba(125,255,171,0.25)"/>
-              </svg>
-            </div>
-            <div class="bento-dash-axis">
-              <span data-lang="axis-today">Hoy</span>
-              <span data-lang="axis-3y">+3a</span>
-              <span data-lang="axis-6y">+6a</span>
-              <span data-lang="axis-10y">+10a</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="bento-card bento-card--tall spotlight-card reveal reveal-delay-1">
-          <div class="bento-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18"/><path d="m8 7 4-4 4 4"/><path d="m8 17 4 4 4-4"/></svg>
-          </div>
-          <h3 data-lang="f4-title">Escenarios</h3>
-          <p data-lang="f4-desc">Bandas optimista, base y pesimista de tu patrimonio futuro.</p>
-          <div class="bento-mini-ui mini-scenarios" aria-hidden="true">
-            <div class="mini-scenario-chart">
-              <svg viewBox="0 0 280 160" preserveAspectRatio="none" class="mini-scenario-svg">
-                <defs>
-                  <linearGradient id="band-opt-fill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(46,224,106,0.28)"/>
-                    <stop offset="100%" stop-color="rgba(46,224,106,0.02)"/>
-                  </linearGradient>
-                  <linearGradient id="band-base-fill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(125,211,252,0.22)"/>
-                    <stop offset="100%" stop-color="rgba(125,211,252,0.02)"/>
-                  </linearGradient>
-                  <linearGradient id="band-pes-fill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(251,113,133,0.2)"/>
-                    <stop offset="100%" stop-color="rgba(251,113,133,0.02)"/>
-                  </linearGradient>
-                </defs>
-                <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
-                  <line x1="0" y1="32" x2="280" y2="32"/>
-                  <line x1="0" y1="64" x2="280" y2="64"/>
-                  <line x1="0" y1="96" x2="280" y2="96"/>
-                  <line x1="0" y1="128" x2="280" y2="128"/>
-                </g>
-                <!-- Optimistic band (top) -->
-                <path d="M0,92 C40,86 70,72 110,58 S180,32 220,24 S260,16 280,12 L280,48 C250,52 210,58 170,72 S80,98 0,108 Z" fill="url(#band-opt-fill)"/>
-                <path d="M0,92 C40,86 70,72 110,58 S180,32 220,24 S260,16 280,12" fill="none" stroke="#2ee06a" stroke-width="2" stroke-linecap="round"/>
-                <!-- Base band -->
-                <path d="M0,108 C45,100 75,90 115,78 S185,55 225,48 S260,42 280,38 L280,68 C250,72 210,78 170,90 S80,112 0,120 Z" fill="url(#band-base-fill)"/>
-                <path d="M0,108 C45,100 75,90 115,78 S185,55 225,48 S260,42 280,38" fill="none" stroke="#7dd3fc" stroke-width="2.25" stroke-linecap="round"/>
-                <!-- Pessimistic band (bottom) -->
-                <path d="M0,120 C50,114 80,106 120,98 S190,82 230,78 S260,74 280,72 L280,98 C250,100 210,104 170,112 S80,128 0,136 Z" fill="url(#band-pes-fill)"/>
-                <path d="M0,120 C50,114 80,106 120,98 S190,82 230,78 S260,74 280,72" fill="none" stroke="#fb7185" stroke-width="2" stroke-linecap="round"/>
-                <circle cx="280" cy="12" r="3.5" fill="#2ee06a"/>
-                <circle cx="280" cy="38" r="3.5" fill="#7dd3fc"/>
-                <circle cx="280" cy="72" r="3.5" fill="#fb7185"/>
-              </svg>
-            </div>
-            <div class="mini-scenario-legend">
-              <div class="mini-scenario"><span class="tag tag-opt" data-lang="tag-opt">Optimista</span><span>€310k</span></div>
-              <div class="mini-scenario"><span class="tag tag-base" data-lang="tag-base">Base</span><span>€265k</span></div>
-              <div class="mini-scenario"><span class="tag tag-pes" data-lang="tag-pes">Pesimista</span><span>€218k</span></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="bento-card bento-card--activos spotlight-card reveal">
-          <div class="bento-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
-          </div>
-          <h3 data-lang="f2-title">Mis activos y crew</h3>
-          <p data-lang="f2-desc">Cartera por titular. Importa y exporta CSV o Excel.</p>
-          <div class="bento-mini-ui mini-assets" aria-hidden="true">
-            <div class="asset-row"><span data-lang="asset-1">Fondos indexados</span><span>€84k</span></div>
-            <div class="asset-row"><span data-lang="asset-2">Cuenta ahorro</span><span>€22k</span></div>
-            <div class="asset-row"><span data-lang="asset-3">Cripto</span><span>€8k</span></div>
-          </div>
-        </article>
-
-        <article class="bento-card bento-card--metas spotlight-card reveal reveal-delay-1">
-          <div class="bento-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
-          </div>
-          <h3 data-lang="f3-title">Metas financieras</h3>
-          <p data-lang="f3-desc">Objetivos con plazo y seguimiento sin confundir patrimonio total.</p>
-          <div class="bento-mini-ui" aria-hidden="true">
-            <div class="mini-goal-row"><span data-lang="goal-1">Casa 2032</span><span>41%</span></div>
-            <div class="ui-progress" style="margin-top:0.35rem"><span style="width:41%"></span></div>
-          </div>
-        </article>
-
-        <article class="bento-card bento-card--coach spotlight-card reveal">
-          <div class="bento-wide-inner">
-            <div>
-              <div class="bento-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg>
-              </div>
-              <h3 data-lang="f5-title">Coach de IA (opcional)</h3>
-              <p data-lang="f5-desc">Preguntas sobre tu simulación con cuotas Free/Plus. Futurit procesa la consulta; Google Gemini genera la respuesta. Sin coach, tus datos no salen del dispositivo.</p>
-            </div>
-            <div class="bento-mini-ui mini-chat" aria-hidden="true">
-              <div class="chat-bubble chat-user" data-lang="chat-user">¿Cómo va mi meta de emergencia?</div>
-              <div class="chat-bubble chat-ai" data-lang="chat-ai">Llevas el 72% del objetivo. A este ritmo lo completas en 8 meses.</div>
-            </div>
-          </div>
-        </article>
-
-        <article class="bento-card bento-card--privacy spotlight-card reveal reveal-delay-1">
-          <div class="bento-icon">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </div>
-          <h3 data-lang="f6-title">Privacidad local</h3>
-          <p data-lang="f6-desc">Sin cuenta obligatoria. Tú controlas exportar y borrar.</p>
-          <div class="privacy-badge" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            <span data-lang="privacy-badge">On-device</span>
-          </div>
-        </article>
-      </div>
+  <section class="preguntas" id="preguntas" data-cabecera="en-blanco">
+    <h2 data-t="f-h">Lo que suele preguntarse</h2>
+    <div>
+      <details><summary><span data-t="q1">¿Futurit es asesoramiento financiero?</span></summary><p data-t="a1">No. Es una herramienta educativa de simulación. No ofrece recomendaciones de inversión reguladas ni sustituye a un asesor profesional.</p></details>
+      <details><summary><span data-t="q2">¿Dónde se guardan mis datos?</span></summary><p data-t="a2">En la app, los datos permanecen en tu dispositivo. Esta web solo recoge tu email si te apuntas a la lista de espera.</p></details>
+      <details><summary><span data-t="q3">¿Cuándo estará disponible?</span></summary><p data-t="a3">Estamos preparando el lanzamiento en la App Store y Google Play. Apúntate a la lista y te avisaremos cuando Futurit esté listo.</p></details>
+      <details><summary><span data-t="q4">¿Tiene coste la app?</span></summary><p data-t="a4">Registrar, simular y seguir tus metas será gratuito. Futurit Plus, con más planes guardados e informes sin marca, puede llegar más adelante como compra dentro de la app. Hoy no hay cobro.</p></details>
+      <details><summary><span data-t="q5">¿Qué datos usa el coach de IA?</span></summary><p data-t="a5">Solo si lo usas: tu pregunta y un resumen de tu simulación. Futurit los envía a Google Gemini para generar la respuesta. Si no lo usas, el resto de la app sigue en tu móvil.</p></details>
+      <details><summary><span data-t="q6">¿Qué datos recoge esta web?</span></summary><p data-t="a6">Solo tu email si te apuntas a la lista de espera, más el registro de tus consentimientos. No vendemos tus datos. Tienes el detalle en la Política de Privacidad.</p></details>
     </div>
   </section>
 
-  <section id="compare" class="compare-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-label"><span data-lang="section-compare">Por qué Futurit</span></p>
-        <h2 data-lang="compare-title">Deja la hoja de cálculo atrás</h2>
-        <p data-lang="compare-subtitle">Arrastra el control para ver la diferencia entre un Excel patrimonial y Futurit.</p>
+  <section class="final" id="lista" data-cabecera="">
+    <svg class="final-linea" viewBox="0 0 700 400" preserveAspectRatio="xMinYMax meet" aria-hidden="true"><path d="M-60 390L180 200L330 300L560 100" fill="none" stroke="#140b4a" stroke-width="62" stroke-linejoin="round"/><circle cx="560" cy="100" r="66" fill="#7c2ae8"/><path id="final-hecho" d="M530 102l21 22 40-46" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" opacity="0"/></svg>
+    <div class="final-dentro">
+      <div class="final-izq">
+        <h2 data-t="l-h">Te avisamos cuando salga</h2>
+        <p data-t="l-p">Pronto en iPhone y Android. Un correo el día del lanzamiento y puedes darte de baja cuando quieras.</p>
       </div>
-
-      <div class="compare-wrap reveal" id="compare-wrap" tabindex="0" role="slider" aria-valuemin="8" aria-valuemax="92" aria-valuenow="50" aria-label="Comparar Excel y Futurit">
-        <div class="compare-layer compare-excel" aria-hidden="true">
-          <div class="excel-mock">
-            <div class="excel-toolbar"><span></span><span></span><span></span></div>
-            <div class="excel-grid">
-              <div class="excel-cell head" data-lang="excel-head-asset">Activo</div>
-              <div class="excel-cell head excel-cell--val" data-lang="excel-head-value">Valor</div>
-              <div class="excel-cell" data-lang="excel-row-1">Fondo A</div>
-              <div class="excel-cell num excel-cell--val">€84.200</div>
-              <div class="excel-cell" data-lang="excel-row-2">Cuenta</div>
-              <div class="excel-cell num excel-cell--val">€22.000</div>
-              <div class="excel-cell" data-lang="excel-row-3">Cripto</div>
-              <div class="excel-cell num err excel-cell--val">€8.400</div>
-              <div class="excel-cell warn" style="grid-column:span 2" data-lang="excel-warn">⚠ Fórmulas desactualizadas · Sin escenarios</div>
-            </div>
-          </div>
-        </div>
-        <div class="compare-layer compare-app" id="compare-app-layer" aria-hidden="true">
-          <div class="compare-app-ui">
-            <div class="compare-app-header">
-              <img src="./assets/logo.png?v=11" alt="Futurit" class="compare-app-logo" width="120" height="53" loading="lazy" decoding="async">
-              <span class="viz-pill" data-lang="viz-pill">Escenario base</span>
-            </div>
-            <p class="compare-app-label" data-lang="ui-wealth">Patrimonio proyectado</p>
-            <p class="compare-app-value num-tabular">€284.500</p>
-            <div class="compare-app-chart">
-              <svg viewBox="0 0 200 60" preserveAspectRatio="none" aria-hidden="true">
-                <defs>
-                  <linearGradient id="cmp-fill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="rgba(46,224,106,0.35)"/>
-                    <stop offset="100%" stop-color="rgba(46,224,106,0)"/>
-                  </linearGradient>
-                  <linearGradient id="cmp-grad" x1="0" y1="0" x2="1" y2="0">
-                    <stop stop-color="#1a9f5c"/>
-                    <stop offset="1" stop-color="#2ee06a"/>
-                  </linearGradient>
-                </defs>
-                <path d="M0,50 L40,42 L80,35 L120,28 L160,18 L200,10 L200,60 L0,60 Z" fill="url(#cmp-fill)"/>
-                <path d="M0,50 L40,42 L80,35 L120,28 L160,18 L200,10" fill="none" stroke="url(#cmp-grad)" stroke-width="2.5" stroke-linecap="round"/>
-              </svg>
-              <div class="compare-app-chart-axis">
-                <span data-lang="axis-today">Hoy</span>
-                <span data-lang="axis-5y">+5a</span>
-                <span data-lang="axis-10y">+10a</span>
-              </div>
-            </div>
-            <div class="compare-app-scenarios">
-              <span class="tag tag-opt" data-lang="tag-opt-amount">Optimista €310k</span>
-              <span class="tag tag-base" data-lang="tag-base-amount">Base €265k</span>
-              <span class="tag tag-pes" data-lang="tag-pes-amount">Pesimista €218k</span>
-            </div>
-          </div>
-        </div>
-        <div class="compare-handle" id="compare-handle" aria-hidden="true">
-          <div class="compare-handle-line"></div>
-          <div class="compare-handle-knob">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg>
-          </div>
-        </div>
-        <input
-          type="range"
-          class="compare-range"
-          id="compare-range"
-          min="8"
-          max="92"
-          value="50"
-          aria-label="Comparar Excel y Futurit"
-          data-lang="compare-aria"
-        >
-        <span class="compare-label compare-label--left" data-lang="compare-left">Excel</span>
-        <span class="compare-label compare-label--right">
-          <img src="./assets/logo.png?v=11" alt="Futurit" class="compare-label-logo" width="100" height="44" loading="lazy" decoding="async">
-        </span>
-      </div>
-    </div>
-  </section>
-
-  <section id="showcase" class="showcase-section">
-    <div class="container">
-      <div class="showcase-panel border-beam-wrap reveal">
-        <div class="showcase-layout showcase-layout--photo">
-          <div class="showcase-copy">
-            <p class="section-label"><span data-lang="section-showcase">Vista previa</span></p>
-            <h2 class="showcase-title" data-lang="showcase-title">Preparando el lanzamiento</h2>
-            <p class="showcase-desc" data-lang="showcase-desc">Futurit llegará pronto a iOS y Android. Claridad patrimonial sin asesoramiento opaco.</p>
-            <ul class="showcase-perks">
-              <li data-lang="perk-1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Sin hojas de cálculo</li>
-              <li data-lang="perk-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Sin asesoramiento opaco</li>
-              <li data-lang="perk-3"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Tus datos, tu dispositivo</li>
-            </ul>
-          </div>
-          <div class="showcase-device" aria-hidden="true">
-            <div class="phone-frame phone-frame--app">
-              <div class="phone-notch"></div>
-              <div class="phone-screen phone-screen--app">
-                <div class="app-status-bar">
-                  <span>9:41</span>
-                  <span class="app-status-icons" aria-hidden="true">
-                    <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="6" width="2" height="4" rx="0.4"/><rect x="3" y="4" width="2" height="6" rx="0.4"/><rect x="6" y="2" width="2" height="8" rx="0.4"/><rect x="9" y="0" width="2" height="10" rx="0.4"/></svg>
-                    <svg width="14" height="10" viewBox="0 0 24 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 8a10 10 0 0 1 15.5-8.4M5 8a6 6 0 0 1 9.3-5M9 8a2 2 0 0 1 3-1.7"/><circle cx="20" cy="12" r="1.5" fill="currentColor" stroke="none"/></svg>
-                    <svg width="22" height="10" viewBox="0 0 28 12" fill="none"><rect x="0.5" y="0.5" width="22" height="11" rx="2.5" stroke="currentColor"/><rect x="2" y="2" width="16" height="8" rx="1.2" fill="currentColor"/><path d="M24 4v4a2 2 0 0 0 0-4z" fill="currentColor" opacity=".45"/></svg>
-                  </span>
-                </div>
-
-                <div class="app-logo-bar">
-                  <span class="app-logo-bar-spacer"></span>
-                  <img src="./assets/logo.png?v=11" alt="Futurit" class="app-logo-img" width="200" height="88" decoding="async">
-                  <span class="app-logo-bar-spacer app-logo-bar-spacer--end">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
-                  </span>
-                </div>
-
-                <div class="app-body">
-                  <h3 class="app-screen-title" data-lang="mock-title">Tu resumen</h3>
-                  <p class="app-screen-sub" data-lang="mock-sub">Proyecta, juega con el tiempo y mira crecer tu plan.</p>
-
-                  <div class="app-card app-card--patrimonio">
-                    <div class="app-card-label-row">
-                      <span data-lang="ui-wealth">Patrimonio proyectado</span>
-                      <span class="app-chip">2032 · 42a</span>
-                    </div>
-                    <strong class="app-card-value">€284.500</strong>
-                    <span class="app-card-delta">+12,4% <span data-lang="mock-vs">vs mes anterior</span></span>
-                    <svg class="app-mini-chart" viewBox="0 0 220 56" preserveAspectRatio="none" aria-hidden="true">
-                      <defs>
-                        <linearGradient id="mock-fill" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stop-color="rgba(167,139,250,0.45)"/>
-                          <stop offset="100%" stop-color="rgba(167,139,250,0)"/>
-                        </linearGradient>
-                      </defs>
-                      <path d="M0,44 C30,40 50,36 70,30 S110,18 140,16 S180,20 220,8 L220,56 L0,56 Z" fill="url(#mock-fill)"/>
-                      <path d="M0,44 C30,40 50,36 70,30 S110,18 140,16 S180,20 220,8" fill="none" stroke="#a78bfa" stroke-width="2.2" stroke-linecap="round"/>
-                    </svg>
-                  </div>
-
-                  <div class="app-card app-card--travel">
-                    <div class="app-card-label-row">
-                      <span data-lang="mock-travel">Time Travel</span>
-                      <span class="app-chip app-chip--mint">Mes 48</span>
-                    </div>
-                    <div class="app-slider" aria-hidden="true"><span style="width:42%"></span></div>
-                  </div>
-
-                  <div class="app-card app-card--goal">
-                    <div class="app-card-label-row">
-                      <span data-lang="goal-1">Casa 2032</span>
-                      <span>72%</span>
-                    </div>
-                    <div class="ui-progress"><span style="width:72%"></span></div>
-                  </div>
-                </div>
-
-                <nav class="app-tabbar" aria-hidden="true">
-                  <span class="app-tab is-active">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 3 10v11h6v-6h6v6h6V10z"/></svg>
-                    <span data-lang="mock-tab-home">Inicio</span>
-                  </span>
-                  <span class="app-tab">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19V9l7-5 7 5v10"/><path d="M9 19v-6h6v6"/></svg>
-                    <span data-lang="mock-tab-plan">Plan</span>
-                  </span>
-                  <span class="app-tab">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M16 6V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v1"/></svg>
-                    <span data-lang="mock-tab-assets">Activos</span>
-                  </span>
-                  <span class="app-tab">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg>
-                    <span data-lang="mock-tab-stress">Escenarios</span>
-                  </span>
-                </nav>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="mascot-band" aria-label="Coach Futurit">
-    <div class="container mascot-band-inner">
-      <picture>
-        <source srcset="./assets/mascot-hero.webp" type="image/webp">
-        <img src="./assets/mascot-hero.png" alt="Mascota Futurit" class="mascot-band-img" width="640" height="640" loading="lazy" decoding="async">
-      </picture>
-      <div class="mascot-band-copy">
-        <p class="section-label"><span data-lang="section-coach">Coach</span></p>
-        <h2 data-lang="coach-band-title">Tu copiloto patrimonial</h2>
-        <p data-lang="coach-band-desc">El coach responde sobre tu simulación con cuotas claras. Local-first: si no lo usas, nada sale del teléfono.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq" class="faq-section">
-    <div class="container">
-      <div class="section-heading reveal">
-        <p class="section-label"><span data-lang="section-faq">Preguntas</span></p>
-        <h2 data-lang="faq-title">Lo que suele preguntarse</h2>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item reveal">
-          <summary data-lang="faq-q1">¿Futurit es asesoramiento financiero?</summary>
-          <p data-lang="faq-a1">No. Es una herramienta educativa de simulación. No ofrece recomendaciones de inversión reguladas ni sustituye a un asesor profesional.</p>
-        </details>
-        <details class="faq-item reveal reveal-delay-1">
-          <summary data-lang="faq-q2">¿Dónde se guardan mis datos?</summary>
-          <p data-lang="faq-a2">En la app, los datos permanecen en tu dispositivo. Esta web solo recoge tu email si te apuntas a la lista de espera.</p>
-        </details>
-        <details class="faq-item reveal reveal-delay-2">
-          <summary data-lang="faq-q3">¿Cuándo estará disponible?</summary>
-          <p data-lang="faq-a3">Estamos preparando el lanzamiento en la App Store y Google Play. Apúntate a la lista y te avisaremos cuando Futurit esté listo.</p>
-        </details>
-        <details class="faq-item reveal reveal-delay-3">
-          <summary data-lang="faq-q4">¿Tiene coste la app?</summary>
-          <p data-lang="faq-a4">El simulador core será gratuito. Futurit Plus (coach ampliado, snapshots, export sin marca) puede llegar más adelante vía compra in-app; hoy no hay cobro. El coach opcional funciona con la cuenta de Futurit y cuotas Free/Plus.</p>
-        </details>
-        <details class="faq-item reveal">
-          <summary data-lang="faq-q5">¿Qué datos usa el coach de IA?</summary>
-          <p data-lang="faq-a5">Solo si lo activas: tu pregunta y un resumen estructurado de la simulación. Futurit los envía a Google Gemini para generar la respuesta. Puedes dejar de usarlo en cualquier momento; el resto de la app sigue local.</p>
-        </details>
-        <details class="faq-item reveal reveal-delay-1">
-          <summary data-lang="faq-q6">¿Qué datos recoge esta web?</summary>
-          <p data-lang="faq-a6">Solo tu email si te apuntas a la lista de espera, más el registro de consentimientos. No vendemos tus datos. Detalle en la Política de Privacidad.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section id="cta" class="cta-section">
-    <div class="container">
-      <div class="cta-card border-beam-wrap reveal">
-        <div class="cta-layout">
-          <div class="cta-benefits">
-            <h2 data-lang="cta-title">¿Quieres ser de los primeros?</h2>
-            <p data-lang="cta-subtitle">Lista de espera para el lanzamiento en iOS y Android.</p>
-            <ul class="cta-perks">
-              <li data-lang="cta-perk-1"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Acceso anticipado al aviso de lanzamiento</li>
-              <li data-lang="cta-perk-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Sin spam: solo novedades de Futurit</li>
-              <li data-lang="cta-perk-3"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Puedes darte de baja cuando quieras</li>
-            </ul>
-          </div>
-
-          <form id="waitlist-form" class="waitlist-form" method="POST">
-            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true">
-            <input type="hidden" name="product" value="Futurit">
-            <input type="hidden" name="terms_version" value="2026-09">
-            <input type="hidden" name="age_confirmed" id="age-confirmed-field" value="no">
-            <input type="hidden" name="privacy_accepted" id="privacy-accepted-field" value="no">
-            <input type="hidden" name="marketing_consent" id="marketing-consent-field" value="no">
-            <input type="hidden" name="consent_language" id="consent-language-field" value="es">
-
-            <div class="waitlist-row">
-              <input type="email" name="email" id="waitlist-email" required placeholder="tu@email.com" autocomplete="email" class="waitlist-input" data-lang-placeholder="cta-placeholder" />
-              <button type="submit" class="btn-primary btn-shimmer" style="white-space:nowrap" data-lang="cta-button">Unirme</button>
-            </div>
-
-            <div class="form-check">
-              <input type="checkbox" id="terms" required />
-              <label for="terms"><span data-lang="terms-text">Confirmo que tengo al menos 16 años y acepto los Términos y la Privacidad.</span></label>
-            </div>
-            <div class="form-check">
-              <input type="checkbox" id="marketing" />
-              <label for="marketing"><span data-lang="marketing-text">Acepto recibir novedades sobre Futurit.</span></label>
-            </div>
-
-            <p id="form-status" class="form-footnote hidden" role="status"></p>
-            <p class="form-footnote" data-lang="privacy-policy">No compartiremos tu email con terceros.</p>
-            <p class="form-footnote" data-lang="disclaimer-short">Futurit está en desarrollo.</p>
-          </form>
-        </div>
-      </div>
+      <form id="waitlist-form" method="POST" action="https://formspree.io/f/mnjrjjdj">
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="miel" aria-hidden="true">
+        <input type="hidden" name="product" value="Futurit">
+        <input type="hidden" name="terms_version" value="2026-09">
+        <input type="hidden" name="age_confirmed" value="no">
+        <input type="hidden" name="privacy_accepted" value="no">
+        <input type="hidden" name="marketing_consent" value="no">
+        <input type="hidden" name="consent_language" value="es">
+        <input type="hidden" name="consent_timestamp" value="">
+        <label class="correo" for="correo" data-t="l-correo">Tu correo</label>
+        <input type="email" name="email" id="correo" required placeholder="tu@email.com" autocomplete="email">
+        <button type="submit" class="boton" data-t="avisame">Avísame</button>
+        <label class="casilla"><input type="checkbox" id="terms" required><span data-t="terms">Confirmo que tengo al menos 16 años y que he leído y acepto los <button type="button" class="modal-link" data-type="terms">Términos y Condiciones</button>, la <button type="button" class="modal-link" data-type="privacy">Política de Privacidad</button> y el <button type="button" class="modal-link" data-type="legal">Aviso Legal</button>.</span></label>
+        <label class="casilla"><input type="checkbox" id="marketing"><span data-t="marketing">Acepto recibir correos promocionales y novedades sobre Futurit (opcional). Puedo darme de baja en cualquier momento.</span></label>
+        <p class="estado" id="estado" role="status" hidden></p>
+        <p class="nota" data-t="l-nota">Usamos tu correo solo para la lista de espera. Los envíos los procesa <a href="https://formspree.io" target="_blank" rel="noopener noreferrer">Formspree</a>. Apuntarse no garantiza acceso ni fecha de lanzamiento.</p>
+      </form>
     </div>
   </section>
 </main>
 
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <nav class="footer-nav" aria-label="Legal">
-        <a href="./terminos.html" data-lang="footer-terms">Términos</a>
-        <span class="sep" aria-hidden="true">·</span>
-        <a href="./privacidad.html" data-lang="footer-privacy">Privacidad</a>
-        <span class="sep" aria-hidden="true">·</span>
-        <button type="button" class="modal-link" data-type="legal" data-lang="footer-legal">Aviso Legal</button>
-        <span class="sep" aria-hidden="true">·</span>
-        <button type="button" class="modal-link" data-type="cookies" data-lang="footer-cookies">Cookies</button>
-        <span class="sep" aria-hidden="true">·</span>
-        <a href="mailto:aplicacionfuturit@gmail.com" data-lang="footer-contact">Contacto</a>
-      </nav>
-      <p class="form-footnote" style="max-width:36rem;text-align:center" data-lang="footer-disclaimer">Futurit es un proyecto en desarrollo.</p>
-    </div>
-    <div class="footer-bottom">
-      <div class="footer-brand">
-        <img src="./assets/logo.png?v=11" alt="Futurit" class="footer-logo" loading="lazy" width="1600" height="704" title="Futurit">
-        <span>&copy; <span id="year"></span> Futurit. <span data-lang="footer-rights">Todos los derechos reservados.</span></span>
-      </div>
-      <div class="footer-social">
-        <a href="https://www.instagram.com/getfuturit/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @getfuturit">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-          <span>@getfuturit</span>
-        </a>
-        <select id="language-switcher" class="lang-select" aria-label="Idioma">
-          <option value="es">Español</option>
-          <option value="en">English</option>
-        </select>
-      </div>
-    </div>
+<footer class="pie" data-cabecera="fuera">
+  <div class="logo"><svg viewBox="0 -14 327.5 114" role="img" aria-label="Futurit"><g fill="none" stroke="currentColor" stroke-width="19"><path d="M9.5 18V100M9 27.5H50M9 62H44" transform="translate(0 0)"/><path d="M9.5 42V74A16.5 16.5 0 0 0 42.5 74V42M42.5 70V100" transform="translate(57 0)"/><path d="M17 28V74Q17 90.5 32 90.5H38M0 51.5H38" transform="translate(116 0)"/><path d="M9.5 42V74A16.5 16.5 0 0 0 42.5 74V42M42.5 70V100" transform="translate(161 0)"/><path d="M9.5 42V100M9.5 76Q9.5 51.5 28 51.5H32" transform="translate(220 0)"/><path d="M9.5 42V100" transform="translate(260.5 0)"/><path d="M17 28V74Q17 90.5 32 90.5H38M0 51.5H38" transform="translate(286.5 0)"/></g><path fill="currentColor" d="M260.5 20.5L278.5 3.5L290.5 12.5L313.5 -10.5V2.5L290.5 25.5L278.5 16.5L260.5 33.5Z"/><circle cx="313.5" cy="-4" r="9" fill="#b48cff"/></svg></div>
+  <div class="pie-enlaces">
+    <a href="./terminos.html" data-t="pie1">Términos</a>
+    <a href="./privacidad.html" data-t="pie2">Privacidad</a>
+    <button type="button" class="enlace-legal" data-type="legal" data-t="pie3">Aviso Legal</button>
+    <button type="button" class="enlace-legal" data-type="cookies">Cookies</button>
+    <a href="mailto:aplicacionfuturit@gmail.com" data-t="pie4">Contacto</a>
+    <a href="https://www.instagram.com/getfuturit/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <select id="idioma" aria-label="Idioma" data-label="idioma"><option value="es">Español</option><option value="en">English</option></select>
   </div>
+  <p class="nota"><span data-t="pie-nota">Futurit es un proyecto en desarrollo. Los contenidos de esta web son informativos y no constituyen asesoramiento financiero ni oferta.</span> © <span id="ano"></span> Futurit</p>
 </footer>
 
-<div id="modal" class="hidden">
-  <div>
-    <button id="modal-close" type="button" aria-label="Cerrar">&times;</button>
-    <h2 id="modal-title" class="modal-title"></h2>
-    <div id="modal-content" class="modal-body"></div>
-  </div>
+<dialog id="dialogo" aria-labelledby="dialogo-titulo">
+  <button type="button" class="cerrar" id="dialogo-cerrar" aria-label="Cerrar" data-label="cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <div class="dialogo"><h2 id="dialogo-titulo"></h2><div id="dialogo-texto"></div></div>
+</dialog>
+
+<div class="cookies" id="cookies" role="region" aria-label="Cookies" hidden>
+  <p data-t="ck">Guardamos en tu navegador tu idioma y esta elección. El formulario usa Formspree. Más en la <button type="button" class="modal-link" data-type="cookies">Política de Cookies</button>.</p>
+  <div><button type="button" data-cookies="rejected" data-t="ck-no">Rechazar no esenciales</button><button type="button" data-cookies="accepted" data-t="ck-si">Aceptar</button></div>
 </div>
 
-<div id="cookie-banner" class="hidden">
-  <div class="cookie-inner">
-    <p class="cookie-text" data-lang="cookie-text">Usamos cookies esenciales y servicios de terceros.</p>
-    <div style="display:flex;gap:0.65rem;flex-shrink:0">
-      <button type="button" id="cookie-reject" class="btn-ghost btn-sm" data-lang="cookie-reject">Rechazar</button>
-      <button type="button" id="cookie-accept" class="btn-primary btn-sm" data-lang="cookie-accept">Aceptar</button>
-    </div>
-  </div>
-</div>
-
-<script src="./site.js" defer></script>
+<script src="./site.js?v=20" defer></script>
 </body>
 </html>

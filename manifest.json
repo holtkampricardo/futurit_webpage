@@ -1,21 +1,21 @@
 {
-  "name": "Futurit — Simulador patrimonial",
+  "name": "Futurit",
   "short_name": "Futurit",
-  "description": "Futurit te ayuda a visualizar tu patrimonio, activos, metas y escenarios financieros.",
+  "description": "Apunta lo que tienes y lo que ahorras. Futurit te enseña cómo va y a dónde podría llegar. Tus datos se quedan en tu móvil. Próximamente en iPhone y Android.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#09090f",
-  "theme_color": "#09090f",
+  "background_color": "#4ade80",
+  "theme_color": "#4ade80",
   "lang": "es",
   "icons": [
     {
-      "src": "./assets/icon-192.png?v=11",
+      "src": "./assets/icon-192.png?v=20",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./assets/icon-512.png?v=11",
+      "src": "./assets/icon-512.png?v=20",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
