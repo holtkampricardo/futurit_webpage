@@ -246,7 +246,7 @@ function viaje() {
     $('v-punto').style.transform = `translate(${ancla}px, ${y.toFixed(1)}px)`;
     const total = Number(linea.dataset.antes) + largos[MESES];
     linea.style.strokeDashoffset = total - (Number(linea.dataset.antes) + largos[i] + (largos[i + 1] - largos[i]) * r);
-    $('v-ano').textContent = 2026 + Math.floor(f / 12);
+    $('v-ano').textContent = new Date().getFullYear() + Math.floor(f / 12);
     $('v-valor').textContent = euros(serie[i] + (serie[i + 1] - serie[i]) * r, 100);
     // De uno en uno: el siguiente apaga al anterior.
     const actual = hitos.findLast((li) => f >= Number(li.dataset.mes) - 6);
